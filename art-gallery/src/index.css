@@ -1,0 +1,32 @@
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  background-color: #f9fafb;
+  font-family: "Inter", sans-serif;
+}
+
+.p-datatable {
+  width: 100%;
+  font-size: 0.95rem;
+}
+
+.p-paginator {
+  justify-content: center;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.3s ease-in-out;
+}
